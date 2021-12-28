@@ -5,29 +5,3 @@ If you want to know how to use this web page, have a look at the README. However
 In short, this tool is based on [Web Cola](https://marvl.infotech.monash.edu/webcola/index.html), which in turn is based on [d3.js](https://d3js.org/). The family data is stored in CSV-tables, that are loaded with the `dataLoader.js`.
 
 For more detailed information, take a look at the other sites in this wiki.
-
-# JavaScript code style
-
-. Use semicolons at end of lines
-. Package functionality in functions
-. Provide documentation on every named function
-. Write comments where necessary
-. Use camelCase in all variable and function names
-. Write lambda functions as arrow functions
-. Have fun!
-
-```js
-doSomeFunctionality("hello world");
-
-/**
- * Documentation
- * @param {string} param
- * @return {params}
- */
-function doSomeFunctionality(param) {
-  let parsedParam = parse(param);
-  parsedParam.numbers.sort((x, y) => x - y);
-
-  return parsedParam
-}
-```
