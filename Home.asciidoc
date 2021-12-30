@@ -1,7 +1,15 @@
+:note-caption: 📝 
+:tip-caption: :bulb:
+:important-caption: :exclamation: 
+:caution-caption: :warning:
+:warning-caption: 💥
+
 # Welcome to the family-tree wiki!
+
+IMPORTANT: This wiki is not finished yet.
 
 If you want to know how to use this web page, have a look at the README. However, if you want to help to develop this tool, you are at the right spot!
 
-In short, this tool is based on [Web Cola](https://marvl.infotech.monash.edu/webcola/index.html), which in turn is based on [d3.js](https://d3js.org/). The family data is stored in CSV-tables, that are loaded with the `dataLoader.js`.
+In short, this tool is based on https://marvl.infotech.monash.edu/webcola/index.html[Web Cola], which in turn is based on https://d3js.org/[d3.js]. The family data is stored in CSV-tables, that are loaded with the `dataLoader.js`.
 
 For more detailed information, take a look at the other sites in this wiki.
