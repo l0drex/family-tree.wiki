@@ -2,6 +2,7 @@
 
 If you want to add translations to a language you know well, you should do the following:
 
+0. Look at the issues and pull requests if someone already works on translations for the language. You can filter them by only looking at those with the `localization` tag.
 1. Fork this repo
 2. Make sure you set your browser to the language for which you want to add translations.
 3. Get the two-letter code for your language, for example, from [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
