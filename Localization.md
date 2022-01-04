@@ -19,7 +19,8 @@ If you want to add translations to a language you know well, you should do the f
           de: "Stammbaum"
         });
         ```
-6. Finally, you can create a pull request! :tada:
+6. Make sure you have no warnings or errors on localization in your console or on the page. Be warned that missing translations in the HTML file can't be detected.
+7. Finally, you can create a pull request! :tada:
 
 
 # How the translation works in details
