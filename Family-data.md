@@ -13,11 +13,11 @@ The family data is represented in two csv-tables that the user can upload on the
 
 As you can see, each person has the following attributes:
 - `ID`: A number bigger than 0. Each ID can only exist once.
-   > ⚠️ The ID `0` is reserved️ for the unknown person. It can be used in families with unknown partners️.
+   > ⚠️ The ID `0` is reserved for the unknown person. It can be used in families with unknown partners.
 - `full_name`: The full name (`surname` + `last name` [+ `(nick name)` if present])
 - `born`: The last name with which the person was born
 - `named`: If the last name that the person was called was different to their actual last name, place it here
-- `gender`: `male`, `female` or anything else. People with `male` gender get a blue background, people with `female` gender a red background and everyone else gets a rainbow.
+- `gender`: `male`, `female` or `divers`. People with `male` gender get a blue background, people with `female` gender a red background, `divers` get a rainbow and anyone else (unspecified) get a gray one.
 - `child_of`: the ID of the family that this person is a child of
 - `birthday`: day the person was born, written as `DD.MM.YYYY`
 - `place_of_birth`: the place where the person was born
