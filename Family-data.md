@@ -1,3 +1,5 @@
+> ⚠️ I am currently working on support for gedcomx files. Once this work is completed, the spreadsheets need to be converted to that new format.
+
 The family data is represented in two csv-tables that the user can upload on the page:
 - one for all the people
 - one for all the families
