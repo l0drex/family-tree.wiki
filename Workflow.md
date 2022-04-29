@@ -3,7 +3,7 @@ The basic workflow through the program is as follows:
 1. In index.html, a gedcomx file can be uploaded. Its contents are saved in the local storage (dataLoader.js).
 2. After submit, the user gets redirected to family-tree.html where the graph is drawn.
 
-# Setup of graph controller
+## Setup of graph controller
 1. Graph controller loads gedcom data from local storage
 2. Search field gets the person names
 3. Id for starting point in the graph is fetched from url
